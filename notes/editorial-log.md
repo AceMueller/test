@@ -100,3 +100,9 @@ Decisions from the editor, newest first. Canon unless later overturned.
   irritation makes him squeeze Saltern's man Dov Ashery over Glasswater at lunch,
   which tips Saltern off that Merevant is on the Ferrow account. (This is Merevant's
   reflex, *retaliate*, and it seeds Saltern's chase in ch. 5.) He blames the fish.
+
+## 2026-11-30: Ch. 1 hiring confirmed; paper thread
+- **The hiring beat stays as is.** Her presence unsettles him, and he hires her
+  because he wants to see her fail.
+- **The editor is intrigued by her claim on stray paper.** Keep it unexplained and
+  grow it into a running thread (see the outline section "Running thread: Asa's paper").
