@@ -115,9 +115,9 @@ documents. Deliberately left mostly undeveloped.
 *Translation*
 - **Familiar to Asa, illegible to the reader.** She knew the mentor intimately and
   thinks of them that way. The *text* never presents a name, epithet or title used
-  as a name, and never gives the reader a full picture. They appear through memory,
+  as a name, and never gives the reader a full picture. He appears through memory,
   practice, pronoun and the fragments Asa doesn't explain.
-- (Gender is still an open question for the editor.)
+- **He is a man.**
 - The manual fragments used as chapter epigraphs may be in the mentor's voice. That
   creates a quiet irony: the discipline can't be written down, and here is someone
   writing it down. Whether the fragments are real, forged or bait is part of the

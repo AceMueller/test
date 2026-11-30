@@ -70,3 +70,13 @@ Decisions from the editor, newest first. Canon unless later overturned.
   what happens when it breaks down.**
 - **Mentor:** familiar to Asa, but stays somewhat illegible to the reader.
 - Moving on to the outline.
+
+## 2026-11-30: Truth-table decisions
+- **The mentor is a man.**
+- **Ferrow recommended Asa.** He needs ways to be the puppetmaster.
+- **Accepted:** Pell is the leak, Mother Ivo dies, Dace is initiated.
+
+## 2026-11-30: Chapter 1 drafted
+- `chapters/01-the-reputation-scene.md` (first draft, for review) and
+  `bible/style.md` (working rules).
+- New names introduced: Merevant's seat is the city of **Assay**; Grosvenor's deputy is **Halloran**.
