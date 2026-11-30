@@ -1,5 +1,7 @@
 # Flawless Extraction (working title)
 
+**Status:** first full draft complete (29 chapters, ~69k words), awaiting editor review.
+
 High fantasy with a transplanted cyberpunk setting, a kung fu movie vibe (fights over lost manuals), and a
 history of cyclically collapsing magical civilizations.
 

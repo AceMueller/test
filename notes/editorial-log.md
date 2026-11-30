@@ -106,3 +106,30 @@ Decisions from the editor, newest first. Canon unless later overturned.
   because he wants to see her fail.
 - **The editor is intrigued by her claim on stray paper.** Keep it unexplained and
   grow it into a running thread (see the outline section "Running thread: Asa's paper").
+
+## 2026-11-30: First full draft complete
+- **Editor's request:** write the whole book (partly to gauge token usage), then
+  review it.
+- **Draft 1** is chapters 1–29, about 69k words. That's shorter than the outline's
+  100k target. Most chapters run 2–3.5k words, so a revision pass can expand where
+  the editor wants more.
+- **Drafting decisions not in the outline** (all open to the editor):
+  - The ch. 3 briefing happens through the Eye at the Tollkeeper's, not in Assay.
+  - Ivo is lost to Caul's ledger rather than killed. She's entered as "resident"
+    because she disobeyed and stayed with the Countess, and the crew briefly forget
+    her until Asa's paper restores her name.
+  - Ferrow's ch. 11 Caul story is contradicted in ch. 16: Edric Tanner is alive, and
+    it was Ferrow's family that was "reduced". Which version is true is never settled.
+  - Merevant's tally starts holding contradictions (ch. 19) because Ferrow's
+    material was fed in through Pell's reports. The Factor-General orders "paper only".
+  - The recommendation has three sources in the text: Grosvenor's seal; Moll
+    (Hask, entered through the new-moon reconciliation); and Ferrow, who offers to
+    tell her and is refused.
+  - Ferrow's last trap (ch. 25): the truth about himself, about who sent her, and
+    about meeting her mentor. She declines, and passes on Edric Tanner's apology.
+  - Coda: Mutt goes with Asa. Her safehouse is a stilt-house on the salt-flats with
+    twelve stacks of paper, one per job. Dace keeps the Countess (on Pell's invented
+    claim about Ivo's wishes) and begins the initiation with the Saltern boy from
+    the Weir ford.
+  - The mentor: the fragment is in his hand. She burned his papers except the eleven
+    pages, which were lost and resurfaced on the Stair. Never explained.

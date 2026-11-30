@@ -185,7 +185,7 @@ After a long moment, he took the knife.
 
 He stood there a moment longer. Then he put the knife in its sheath, and turned round,
 and waded back across the ford to the far bank, and walked up into the scrub without
-looking back. Dace never saw him again.
+looking back. Dace did not expect to see him again.
 
 The fight was over after that. It ended the way Saltern fights end, all at once and
 loudly, the survivors scrambling up the bank dragging the ones who could still be
