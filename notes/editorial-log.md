@@ -53,3 +53,11 @@ Decisions from the editor, newest first. Canon unless later overturned.
   should work. Drafted as **the Concordance**.
 - "Script" for legible magic and "Names" for Johnsons approved (Names for now).
 - First draft of `bible/characters.md`.
+
+## 2026-11-30: Houses, consensus and mentor revised
+- **Houses must not be defined by one expertise.** All great Houses are in every
+  game. They differ by origin, culture, temperament, territory and style.
+  (Rewritten. The "Concordance" draft and the sector tables are dropped.)
+- **No Concordance.** Inter-House cooperation is **implicit**: it exists only through
+  shared incentive and is never named, organized or confronted out loud.
+- **The mentor has no name presented**, including no title used as a name.

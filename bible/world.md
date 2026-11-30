@@ -56,32 +56,70 @@ the power.
 ## The Houses
 
 The Ascendant Houses are the source's corporate states, and like cyberpunk
-conglomerates they are **in every game**. Each has a public face, the business
-it's famous for and the engine it rose on, but behind that face it owns pieces of
-everything: trade, security, salvage, grafts, records, debt, rumour, and stakes
-in each other. Their names are Ledger-tongue engine designations with disputed
-meanings.
+megacorps **they're all in every game.** Every great House trades, lends, insures,
+runs academies and turns out form-disciples. Every one of them also hires security,
+excavates, sells relics and grafts, keeps records, prints rumour and owns pieces of
+the others. None is "the House that does X." What separates them is **origin,
+culture, temperament, territory and style:** what working for them feels like, how
+they make deals, and how they behave when things go wrong.
 
-| House | Public face | What it's also into | The name's disputed meaning |
-|---|---|---|---|
-| **Merevant** | Grossman's House. Trade, credit and insurance: it prices risk with its tallies | Security contracting, debt-holding, broadsheets and rumour-mills, salvage stakes, an office in every port | "Measure of value" / "the measured" (the ones being weighed) |
-| **Hask** | The human-capital House: academies, form-disciples, soldiers for hire | Dossier markets (selling the manuals of other people's styles), prisons and labour contracts, arms, grafts. And a long-running secret project to **turn the discipline into script** | "Held line" / "cage" |
-| **Idrisse** | Augury purists, close to a priesthood. The oldest and strangest engines | Engine maintenance for *every* House (Idrissene technicians are inside everyone's machines), archives that hoard manuals as "preservation", medicine, records of birth and death | "Clear sight" / "the seen" |
-| **Saltern Combine** | Young upstart salvagers who loot faster than they understand | The relic trade, Marches logistics, black markets, cheap grafts, freelance crews. Not yet fully part of the Concordance (below), and wants in | Not Ledger-tongue: named after the salt flats where they dug up their engine |
+Their names are Ledger-tongue engine designations with disputed meanings.
 
-**Why Hask is central to *Flawless Extraction*.** Hask is the institutional attempt
-to manufacture the discipline, and its failure. Every form-disciple is a product
-of Hask's belief that anything can be written down and drilled. Hask sells
-legibility: legible soldiers to protect you, and other people's legibility
-(their schools' manuals) to use against them. The operative is the thing Hask's
-whole business model says can't exist. If the target carries anything resembling a
-manual of the discipline, Hask wants it more than anyone.
+### Merevant
+- **Name:** "measure of value" / "the measured" (the ones being weighed).
+- **Origin:** dug up its engine under an old Aumerathi counting-house, and has acted
+  like the rightful heir ever since.
+- **Culture:** old money, polished, patient and courteous. A Merevant deal feels
+  like a favour until you read it twice. Its people are sure that everyone, sooner
+  or later, has a price.
+- **Under pressure:** it **retaliates.** It reaches for leverage, calls in debts and
+  makes an example of someone. Predictably.
+- Grossman's House.
+
+### Hask
+- **Name:** "held line" / "cage".
+- **Origin:** rose out of the Long Dividing as a warlord's alliance that bought an
+  engine and never stopped fortifying around it.
+- **Culture:** hard, proud and austere, with a cult of perfect execution. It's
+  meritocratic in a way that grinds people down. Its people are the most
+  thoroughly drilled in the world at everything they do (trade, law, war,
+  scholarship), and so the easiest to read.
+- **Under pressure:** it **defends.** It closes ranks, fortifies, holds the line
+  and hardens procedure. Predictably.
+- **Its tie to *Flawless Extraction*:** Hask's culture is the purest form of the
+  belief that discipline is something institutions can instil. The operative's
+  existence is an insult to everything Hask is proud of.
+
+### Idrisse
+- **Name:** "clear sight" / "the seen".
+- **Origin:** the oldest of the great Houses. Its engines were already running,
+  half-understood, during the Long Dividing, and it may be older than it admits.
+- **Culture:** quiet, ritualized, insular and fatalistic, half court and half
+  priesthood. Its people talk as if everything has already happened and they're
+  just reading it back.
+- **Under pressure:** it **takes cover.** It withdraws, waits, lets others bleed and
+  outlasts them. Predictably.
+
+### Saltern Combine
+- **Name:** not Ledger-tongue. It's named after the salt flats where its founders
+  dug up their engine, and the older Houses consider that vulgar.
+- **Origin:** a consortium of salvage crews and lesser Houses that hit something
+  enormous two generations ago.
+- **Culture:** new money, fast, reckless, flashy and generous. It takes everything
+  before it understands anything.
+- **Under pressure:** it **chases.** It throws money and people at the problem and
+  doubles down. Predictably.
+
+> **Design note.** Each great House's pressure reflex is one of the source's
+> instinctive stress reactions (*take cover, defend, retaliate, chase*) at the scale
+> of an institution. That's exactly what makes them ambushable, and none of them sees
+> its own reflex. It stays subtext and is never stated in the text.
 
 House titles: a **Factor** is a senior executive. Grossman is a Factor of Merevant.
 
 ### More players
 
-The four great Houses are only the largest. In the background:
+The four great Houses are only the largest, and they're never alone in any market:
 - **Lesser Houses** run smaller engines, rent themselves to the great ones and
   dream of ascending: **Ostrel**, **Vantry**, the **Amber Coil** and others.
 - **Fallen Houses** whose engines died or were destroyed. Some of their ledgers
@@ -91,26 +129,26 @@ The four great Houses are only the largest. In the background:
 - **Free ports, smuggler networks and salvage guilds** in the Marches.
 - **Designer cults**, who believe a hidden hand curates the cycle.
 
-### The Concordance
+### The unspoken consensus
 
-Publicly, the Houses are rivals. Covertly, they're **a little in bed together**.
-In accounting, a concordance is the reconciliation of separate ledgers. In secret,
-the great Houses reconcile their tallies so that their predictions don't
-contradict each other. Since prediction enforces reality, this means **they
-quietly agree on what is real** inside their territories.
+There's no alliance, no council and no name for it. But every House's power
+depends on the same thing: a world that is **legible, priced and predictable.**
+Shared incentives produce what looks like cooperation:
 
-- **Shared worldview:** everything worth having can be reckoned. Anything that
-  can't be reckoned is noise, superstition or a threat.
-- **In practice:** shared dossiers, honoured ledgers, mutual non-interference in
-  each other's core territories, and joint suppression of anything that makes the
-  tallies disagree.
-- **The Marches are where the Concordance doesn't reach,** or where it's
-  deliberately left unresolved: a dumping ground, a proving ground, and a place to
-  fight wars that the official ledgers never record.
-- **The discipline is an embarrassment to the Concordance.** Grossman's contempt
-  is its ideology speaking.
-- Few people inside the Houses know the Concordance exists. Grossman may half-know,
-  as a Factor would, and dismiss the half he doesn't like.
+- Their tallies tend to drift toward agreement, because tallies that contradict
+  each other cost everyone money.
+- Their rivalries stop short of anything that would make the world itself less
+  reckonable.
+- They all treat unreadable things (the discipline, real chaos, people who
+  want nothing) as noise, superstition or a threat, and they react to them alike
+  without ever deciding to.
+- The Marches are where this breaks down, and it's also convenient for all of them
+  that the breakdown stays out there.
+
+**Nobody would ever say it out loud.** Anyone who does sounds like a Designer
+cultist, and in a way they would be: it's design without a designer at the scale of
+a whole civilization. It never appears in the text as a thing with a name, only as a
+pattern the reader may slowly notice.
 
 ## The Marches
 
