@@ -1,0 +1,105 @@
+# Translation Memo: Flawless Extraction → High Fantasy
+
+Status: **proposal, awaiting editor review.** Nothing here is canon until it
+appears in `notes/editorial-log.md`.
+
+Source: `source/Flawless_Extraction_Setting_Bible.pdf` (Nov 11, 2026).
+
+## The core finding
+
+The source bible already says that *"every profile, dossier and habit is a manual
+for ambushing its owner."* In a kung fu movie, a manual is literally a school's
+techniques written down. The book borrows that *vibe* (fights over lost manuals),
+not the wuxia genre itself: the world is high fantasy. The transplant rests on one fusion:
+
+> **A martial manual is a weapon and a dossier at the same time.** Stealing a
+> school's manual gives you its power, and it also tells you exactly how every
+> student of that school will move under stress.
+
+That's why manuals get fought over, and it's the source's "gear is legible
+product" in kung fu form. A fighter trained from a known manual is a known
+quantity. The more famous the school, the more readable its students.
+
+## What carries over unchanged
+- The premise, all five theme bullets, the discipline in full (emptiness, relaxed
+  unpredictability, kindness, walking away, the robust move, cost).
+- The core triangle: operative / target / Johnson. Also the Watson device, the
+  muggle team, the dead mentor, the failed-operations backdrop, the twist ladder
+  and twist techniques, and the ending in all seven beats.
+- Guru yoga needs no translation. A devotional practice centred on a dead master
+  fits a world of masters, lineages and schools better than it fits cyberpunk.
+- The title. *Extraction* gains a fifth level: these empires literally **excavate**
+  the ruins of the previous cycle for power.
+
+## The mapping
+
+| Cyberpunk source | High fantasy proposal |
+|---|---|
+| Corporate states | **Ascendant Houses**: dynastic powers built on knowledge dug from the last cycle's ruins |
+| Prediction tech; the Zone | **Augury**: oracle-engines, divination ledgers and bound seers make life inside a House's territory scripted and priced in |
+| The borderlands | **The Marches** (placeholder name): lawless country between the Houses, layered over the ruins of past cycles, where no augury works cleanly |
+| Gear / chrome | **Relics and school techniques**: flawless in the context they were made for, fully documented everywhere else |
+| Drillers | **Form-disciples**: products of House academies who drill a manual to perfection and are perfectly readable |
+| Schools & failure modes (Drillers, Randomizers, the Flat, Designers) | Literal **rival martial schools**, plus a debate in the Marches about which approach is the true art |
+| Reputation as a hackable signal | **Renown in the Marches**: titles, rankings, tavern stories. All of it can be planted |
+| Grossman's dashboards | **Scrying pools and oracle reports.** His late glimpse of the guru yoga happens through a scrying mirror |
+| Decker / muscle / rigger | **Ward-breaker / sect-trained blade / beast- or construct-handler** |
+| Failed operations as live wreckage | Same, **layered on top of deep-time wreckage** (see below) |
+| Mentor's doctrine fragments | **The manual everyone is hunting** (see below) |
+
+## The Netheril backdrop
+
+Proposal: **the cycle is the source's themes playing out at the scale of civilizations.**
+
+- Each age, a power digs up the old trove and uses augury to make its world
+  perfectly predictable and efficient to extract from.
+- That predictability is exactly what destroys it. Its people lose the ability to
+  cope with real uncertainty, its whole order becomes legible, and eventually
+  something unmodelled arrives. The empire falls the way a Driller falls.
+- The collapse leaves wreckage. Manuals get scattered, hidden or falsified, and the
+  ruins are still armed.
+- **Design without a designer:** the cycle *looks* engineered, as if some secret sect
+  curates it, but probably no one is steering. That gives the answer to my earlier
+  "tragic or conspiratorial?" question: it *looks* conspiratorial and is probably
+  tragic. Characters who insist on a hidden designer are making Grossman's mistake
+  at a historical scale.
+- "Recursion in the terrain" becomes literal. The current job crosses debris from
+  recent failed operations, which sits on top of debris from fallen empires.
+
+## The manual at the centre (biggest proposal)
+
+The discipline "cannot be built by institutions" and passes only through
+"disasters and personal lineage." So **every House wants a written manual of the
+discipline, and the existence of such a manual is a contradiction:** a discipline
+that has been written down becomes predictable. That's why the Houses keep
+producing form-disciples.
+
+Possible use: the target's surface story (layer 1, "carrying something
+valuable") is that he holds a recovered fragment of the discipline's manual, or a
+relic from the last cycle. That gives every faction a classic kung fu reason to
+fight. The book's answer is the source's answer: the manual can't deliver what
+they want, and the robust move ends the fight by making the prize worthless.
+
+## Tensions that need your call
+
+1. **How much on-page fighting?** Kung fu films revel in combat. The source says
+   "brute force is a cheap thrill." My proposal: plenty of kinetic fights, but each
+   one is won by being unreadable rather than by power, and her best fights are the
+   ones she ends or walks out of (*Sanjuro*: the best sword stays in its scabbard).
+   Other characters get the spectacular set pieces.
+2. **Is the discipline magic?** Proposal: no. Everyone else's power is real,
+   *legible* magic. Hers is "almost magic" because it isn't magic at all.
+3. **Genre ambush.** The source opens as "deliberately generic cyberpunk." Swap in
+   deliberately generic high fantasy with a kung fu edge: a stolen manual, a
+   ranked reputation, the expected climactic duel. The duel never happens the way the
+   reader is set up to expect.
+4. **Scope.** Keep the single job as the whole novel, with the empire cycle as
+   backdrop? I recommend yes.
+5. **Names and texture.** Decided: high fantasy, *not* explicitly wuxia. Kung fu
+   films are a vibe source (manuals, schools, lineages, duels), alongside the
+   source's samurai and Melville films. Open: what the invented world's naming
+   and cultural texture should be.
+6. **Open questions from the source** (who recommended her, the truth table,
+   survivors and the leak, her path, the living counterpart) are still open. I
+   suggest we settle the first four before outlining, and leave the truth table
+   partly undecided on purpose, as the source itself suggests.
