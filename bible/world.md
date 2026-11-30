@@ -110,10 +110,12 @@ Their names are Ledger-tongue engine designations with disputed meanings.
 - **Under pressure:** it **chases.** It throws money and people at the problem and
   doubles down. Predictably.
 
-> **Design note.** Each great House's pressure reflex is one of the source's
+> **Design note (approved).** Each great House's pressure reflex is one of the source's
 > instinctive stress reactions (*take cover, defend, retaliate, chase*) at the scale
 > of an institution. That's exactly what makes them ambushable, and none of them sees
-> its own reflex. It stays subtext and is never stated in the text.
+> its own reflex. It stays subtext and is never stated in the text. The book's
+> through-line: **the costs and benefits of legibility, and what happens when it
+> breaks down.**
 
 House titles: a **Factor** is a senior executive. Grossman is a Factor of Merevant.
 

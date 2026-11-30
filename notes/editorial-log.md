@@ -61,3 +61,12 @@ Decisions from the editor, newest first. Canon unless later overturned.
 - **No Concordance.** Inter-House cooperation is **implicit**: it exists only through
   shared incentive and is never named, organized or confronted out loud.
 - **The mentor has no name presented**, including no title used as a name.
+
+## 2026-11-30: Approvals; the book's through-line
+- **Hask in its current form: especially liked.**
+- **House pressure reflexes approved** (Idrisse takes cover, Hask defends, Merevant
+  retaliates, Saltern chases). Run with it.
+- **Through-line:** the book is about **the costs and benefits of legibility, and
+  what happens when it breaks down.**
+- **Mentor:** familiar to Asa, but stays somewhat illegible to the reader.
+- Moving on to the outline.

@@ -113,9 +113,11 @@ Died on the job. Present through memory, practice, and possibly the in-world doc
 documents. Deliberately left mostly undeveloped.
 
 *Translation*
-- **The mentor has no name presented anywhere:** not in the text, not as an
-  epithet, and not as a title used like a name. They exist through memory, practice
-  and pronoun only. (Gender is still an open question for the editor.)
+- **Familiar to Asa, illegible to the reader.** She knew the mentor intimately and
+  thinks of them that way. The *text* never presents a name, epithet or title used
+  as a name, and never gives the reader a full picture. They appear through memory,
+  practice, pronoun and the fragments Asa doesn't explain.
+- (Gender is still an open question for the editor.)
 - The manual fragments used as chapter epigraphs may be in the mentor's voice. That
   creates a quiet irony: the discipline can't be written down, and here is someone
   writing it down. Whether the fragments are real, forged or bait is part of the
