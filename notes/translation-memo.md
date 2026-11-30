@@ -80,6 +80,45 @@ relic from the last cycle. That gives every faction a classic kung fu reason to
 fight. The book's answer is the source's answer: the manual can't deliver what
 they want, and the robust move ends the fight by making the prize worthless.
 
+## Tone: cyberpunk feel, living in the wreckage
+
+*Decided:* keep the original cyberpunk feel. Proposal for getting it in a fantasy world:
+
+- **The Houses are megacorps in everything but name.** Jobs, Johnsons, crews,
+  deniable assets, contracts and after-action reports. The jargon is street-level
+  and transactional, not courtly.
+- **Ruin-relics are the chrome.** The Houses' power comes from salvage they only
+  half understand: augury engines, wards and bodily enhancements dug out of the
+  last cycle's ruins. It works perfectly in the context it was built for and
+  unpredictably outside it. That's cyberpunk's alienation from its own
+  technology, with archaeology added.
+- **Living in the wreckage of something greater.** Every House is smaller and
+  cruder than the empire whose bones it lives in. People build markets inside dead
+  machines whose purpose nobody remembers. The night skyline is lit by ancient
+  wards still running on nobody's orders.
+- **Feel source: Netheril or Chinese history?** You offered either. My
+  recommendation is to *lead with the Netheril feel* (the ruins are literally of
+  higher magic, so the cyberpunk tech feel lands) and *borrow the Chinese dynastic
+  cycle's fatalism* as the way people talk about history: "the realm long divided
+  must unite; long united, must divide," plus each new House claiming a mandate
+  it can't really hold. Both are about living after something greater. They
+  combine without making the book read as Chinese-coded or wuxia.
+
+## Status of the discipline
+
+*Decided by editor:* vague. Not easily legible as magic; not widely respected by
+practitioners of legible magic.
+
+Proposal for how that shows up on the page:
+- Legible-magic practitioners file it under superstition, luck, a con, or "just
+  good fieldcraft." Grossman's contempt is the institutional version of this.
+- The text never confirms it either way. Events around her are explainable as
+  skill and also slightly too convenient, the way a reader can't prove a
+  coincidence was designed (*judge by design, not intent*, turned on the reader).
+- Legible magic is exactly the kind augury can read. If the discipline *is*
+  something more, part of why it works may be that no instrument in the world is
+  built to register it. That stays a possibility, never a statement.
+
 ## Tensions that need your call
 
 1. **How much on-page fighting?** Kung fu films revel in combat. The source says
@@ -87,8 +126,9 @@ they want, and the robust move ends the fight by making the prize worthless.
    one is won by being unreadable rather than by power, and her best fights are the
    ones she ends or walks out of (*Sanjuro*: the best sword stays in its scabbard).
    Other characters get the spectacular set pieces.
-2. **Is the discipline magic?** Proposal: no. Everyone else's power is real,
-   *legible* magic. Hers is "almost magic" because it isn't magic at all.
+2. **Is the discipline magic?** *Decided:* deliberately vague. It isn't easily
+   legible as magic, and practitioners of legible magic don't widely respect it.
+   (See "Status of the discipline" below.)
 3. **Genre ambush.** The source opens as "deliberately generic cyberpunk." Swap in
    deliberately generic high fantasy with a kung fu edge: a stolen manual, a
    ranked reputation, the expected climactic duel. The duel never happens the way the

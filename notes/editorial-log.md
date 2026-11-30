@@ -20,3 +20,12 @@ Decisions from the editor, newest first. Canon unless later overturned.
 ## 2026-11-30: Genre
 - **Not explicitly wuxia.** High fantasy world. Kung fu movies supply a vibe
   (fights over lost manuals, schools, lineages), not the genre, terminology or setting.
+
+## 2026-11-30: The discipline's status; tone
+- **The discipline's magical status stays vague.** It shouldn't be easily legible as
+  magic, and practitioners of legible magic don't widely respect it.
+- **Keep the original cyberpunk feel** (Houses as corps, jobs, crews, street-level
+  grit) inside the fantasy world.
+- **Atmosphere of living in the wreckage of something greater.** Source: Chinese
+  history or the Netheril arc. Claude recommends Netheril-led with Chinese
+  dynastic-cycle fatalism as texture (see memo). *Pending editor confirmation.*
