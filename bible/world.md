@@ -55,18 +55,62 @@ the power.
 
 ## The Houses
 
-The Ascendant Houses are the source's corporate states. Each one rose by
-excavating and running a major relic-engine. Their names are Ledger-tongue engine
-designations whose meanings are disputed.
+The Ascendant Houses are the source's corporate states, and like cyberpunk
+conglomerates they are **in every game**. Each has a public face, the business
+it's famous for and the engine it rose on, but behind that face it owns pieces of
+everything: trade, security, salvage, grafts, records, debt, rumour, and stakes
+in each other. Their names are Ledger-tongue engine designations with disputed
+meanings.
 
-| House | Character | The name's disputed meaning |
-|---|---|---|
-| **Merevant** | Grossman's House. Mercantile, polished, utterly confident in its tallies | "Measure of value" / "the measured" (the ones being weighed) |
-| **Hask** | Martial. The finest form-disciple academies; the most legible soldiers in the world | "Held line" / "cage" |
-| **Idrisse** | Augury purists, close to a theocracy. Their engines are the oldest and strangest | "Clear sight" / "the seen" |
-| **Saltern Combine** | Young upstart salvagers who loot faster than they understand. Volatile and rising | Not Ledger-tongue: named after the salt flats where they dug up their engine |
+| House | Public face | What it's also into | The name's disputed meaning |
+|---|---|---|---|
+| **Merevant** | Grossman's House. Trade, credit and insurance: it prices risk with its tallies | Security contracting, debt-holding, broadsheets and rumour-mills, salvage stakes, an office in every port | "Measure of value" / "the measured" (the ones being weighed) |
+| **Hask** | The human-capital House: academies, form-disciples, soldiers for hire | Dossier markets (selling the manuals of other people's styles), prisons and labour contracts, arms, grafts. And a long-running secret project to **turn the discipline into script** | "Held line" / "cage" |
+| **Idrisse** | Augury purists, close to a priesthood. The oldest and strangest engines | Engine maintenance for *every* House (Idrissene technicians are inside everyone's machines), archives that hoard manuals as "preservation", medicine, records of birth and death | "Clear sight" / "the seen" |
+| **Saltern Combine** | Young upstart salvagers who loot faster than they understand | The relic trade, Marches logistics, black markets, cheap grafts, freelance crews. Not yet fully part of the Concordance (below), and wants in | Not Ledger-tongue: named after the salt flats where they dug up their engine |
+
+**Why Hask is central to *Flawless Extraction*.** Hask is the institutional attempt
+to manufacture the discipline, and its failure. Every form-disciple is a product
+of Hask's belief that anything can be written down and drilled. Hask sells
+legibility: legible soldiers to protect you, and other people's legibility
+(their schools' manuals) to use against them. The operative is the thing Hask's
+whole business model says can't exist. If the target carries anything resembling a
+manual of the discipline, Hask wants it more than anyone.
 
 House titles: a **Factor** is a senior executive. Grossman is a Factor of Merevant.
+
+### More players
+
+The four great Houses are only the largest. In the background:
+- **Lesser Houses** run smaller engines, rent themselves to the great ones and
+  dream of ascending: **Ostrel**, **Vantry**, the **Amber Coil** and others.
+- **Fallen Houses** whose engines died or were destroyed. Some of their ledgers
+  still run in the Marches, enforcing the will of a House that no longer exists.
+  **Caul** is the best-known.
+- **Schools and sects** guard their own manuals and sell blades to whoever pays.
+- **Free ports, smuggler networks and salvage guilds** in the Marches.
+- **Designer cults**, who believe a hidden hand curates the cycle.
+
+### The Concordance
+
+Publicly, the Houses are rivals. Covertly, they're **a little in bed together**.
+In accounting, a concordance is the reconciliation of separate ledgers. In secret,
+the great Houses reconcile their tallies so that their predictions don't
+contradict each other. Since prediction enforces reality, this means **they
+quietly agree on what is real** inside their territories.
+
+- **Shared worldview:** everything worth having can be reckoned. Anything that
+  can't be reckoned is noise, superstition or a threat.
+- **In practice:** shared dossiers, honoured ledgers, mutual non-interference in
+  each other's core territories, and joint suppression of anything that makes the
+  tallies disagree.
+- **The Marches are where the Concordance doesn't reach,** or where it's
+  deliberately left unresolved: a dumping ground, a proving ground, and a place to
+  fight wars that the official ledgers never record.
+- **The discipline is an embarrassment to the Concordance.** Grossman's contempt
+  is its ideology speaking.
+- Few people inside the Houses know the Concordance exists. Grossman may half-know,
+  as a Factor would, and dismiss the half he doesn't like.
 
 ## The Marches
 

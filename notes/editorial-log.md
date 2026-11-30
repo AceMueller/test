@@ -42,3 +42,14 @@ Decisions from the editor, newest first. Canon unless later overturned.
 - **Confirmed:** names salvaged from a dead language nobody fully speaks
   (Ledger-tongue).
 - First drafts: `bible/world.md`, `bible/history.md`.
+
+## 2026-11-30: Houses as conglomerates
+- **Houses are cyberpunk conglomerates, into every possible game.** Their high-level
+  associations are just public faces.
+- **More players in the background** beyond the four great Houses.
+- **Hask needs a clear tie to the Flawless Extraction idea.** Revised: it's the
+  institutional attempt to manufacture the discipline.
+- **The Houses are covertly in bed together**, sharing a sense of how the world
+  should work. Drafted as **the Concordance**.
+- "Script" for legible magic and "Names" for Johnsons approved (Names for now).
+- First draft of `bible/characters.md`.
