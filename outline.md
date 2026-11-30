@@ -197,6 +197,26 @@ recommendation line whose source isn't recorded.
 
 ---
 
+## Running thread: Asa's paper
+
+Set up in ch. 1: anything written she finds in the field is hers. She's never asked
+why, and it's never explained. It should look like a quirk, then a habit, and only in
+retrospect like a strategy (and possibly not even a strategy, just an option she kept
+open).
+
+- **Act I:** small, easy to miss. She pockets a waybill at the sometimes-there
+  safehouse (ch. 4) and a love letter from a dead Saltern operative (ch. 5). Dace
+  thinks she's looting. Pell thinks it's sweet.
+- **Act II:** the habit gets noticeable and odd. She trades for a smuggler's ledger
+  instead of ammunition, and she takes the burned handler's letters (ch. 12). The crew
+  starts to resent it. Grosvenor, watching, logs it as petty theft or as selling
+  intelligence. He's right about the facts and wrong about what they mean.
+- **Act III:** the paper *is* the complete, contradictory record. The robust move
+  (ch. 23–24) runs on it, and Grosvenor, who gave it away because it was worthless,
+  watches it end his operation.
+- **Coda:** at the safehouse, a stack of paper. Perhaps a copy of Grosvenor's
+  after-action report is on it. Whether she reads any of it again is left open.
+
 ## Trailer hooks (earned, not dangled)
 - Grosvenor's report waiting for the next Name.
 - The initiated survivors.
