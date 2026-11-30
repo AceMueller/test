@@ -32,6 +32,14 @@ that she's the one who walks out of jobs nobody else does, not that the jobs go 
 - Female, partly to underline that brute force is a cheap thrill here.
 
 *Translation*
+- **Not a sphinx.** She has wants and agendas, sometimes several, and they make sense
+  in her own logic. They're just obscure, partial and constantly in flux, so from
+  outside they're inscrutable. What she does should never read as random or
+  self-defeating. It should read like a strategy you can't quite reconstruct.
+  - Example (ch. 1): a modest fee, **all upfront, in coin**. That removes the leash
+    of held-back pay and leaves nothing between her and the client to manage. Plus
+    one specific want: **any paper she finds in the field is hers to keep.** (This
+    pays off at the robust move, but she may not have a plan for it yet.)
 - She uses no script she depends on and carries no grafts. She may carry ordinary
   relics, using them lightly and abandoning them easily.
 - She functions in the Marches while reality renegotiates. Whether the discipline

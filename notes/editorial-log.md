@@ -80,3 +80,12 @@ Decisions from the editor, newest first. Canon unless later overturned.
 - `chapters/01-the-reputation-scene.md` (first draft, for review) and
   `bible/style.md` (working rules).
 - New names introduced: Merevant's seat is the city of **Assay**; Grosvenor's deputy is **Halloran**.
+
+## 2026-11-30: Asa is too much of a sphinx
+- **Editor's note:** mostly likes the protagonist, but she's a little too much of a
+  sphinx. The fee scene was the clearest case: she was negotiating against herself.
+- **Rule:** she isn't random. She seems to have an agenda, but it's so obscure and so
+  much in flux that it's inscrutable.
+- **Ch. 1 revision:** a modest (not absurd) fee, **paid upfront in coin** (no leash, no
+  trail), plus a specific want: **any paper she finds in the field is hers.** The
+  fig-water request during the negotiation was cut.
