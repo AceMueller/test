@@ -371,37 +371,77 @@ She named a fee.
 He had a range in mind, since he always did, and he had been looking forward to
 the part of the conversation where she named a figure on the high side of it and he
 expressed regret, and then they came to an arrangement in which she believed she had
-won. The figure she named was not on the high side of his range. It was well below the
-bottom of it. It was about what Merevant paid the woman who cleaned the tally-glass.
-
-He looked at her for a long moment.
+won. The figure she named was not on the high side of his range. It was below the
+bottom of it. Not insultingly below. It was about what a good Marches guide would
+ask for a long season, a sensible, working number, the kind of number a person
+names when they've thought about it and don't intend to discuss it.
 
 "That's for the job?"
 
-"That's for the job."
+"That's for the job. All of it now, before we leave. In coin."
 
-"You understand that the schools' blades I'm also considering would charge
-twenty times that."
+There it was. Grosvenor felt the small, warm click of a mechanism engaging, and
+relaxed for the first time since he'd come out of the inner office.
 
-"I expect they would."
+Nobody got paid in full before a Marches job. That wasn't Merevant policy, it was
+simply how the world worked. You paid a third on signing, a third on contact and
+the rest on delivery, and the part you held back was what kept a contractor
+pointed in the right direction when the ground started moving under her. Held-back
+money was a leash. Every contractor he had ever hired had pulled against the leash
+and none of them had ever asked him to take it off, because they knew what it meant
+to ask.
 
-"Then why—" He stopped. He knew this game; he had played it from the other
-side. A low fee was a lever like any other. It put the buyer in your debt. It made
-him wonder what you really wanted. It made him less careful about the contract,
-because he was so pleased with the price. He smiled. "And in addition to the fee?"
+And coin, not Merevant credit. Credit went through the tallies. Credit could be
+followed, frozen, clawed back and, if necessary, discussed with whoever she spent it
+on. Coin was a sack of metal that forgot where it came from.
 
-"Nothing."
+So that was the shape of it: a modest fee to make the upfront payment palatable, so
+she could walk off into the Unresolved with a season's wages and never be heard from
+again. He had seen better cons. He had also seen a great many worse ones.
 
-"No share of the asset? No first refusal on the fragment? There's nothing you
-want from this that I could give you?"
+"You understand what you're asking," he said pleasantly.
 
-She seemed to consider the question kindly, as though he had asked whether there
-were anything she needed from the shops.
+"I think so."
 
-"Your fig could do with some water," she said. "But you don't need to give me
-that."
+"You're asking me to pay a contractor with a record of seven failures in eleven
+for the whole job before she's done any of it, in a currency I can't recall."
 
-From the outer office there came a small sound that might have been Halloran.
+"Yes."
+
+"Why would I do that?"
+
+She seemed to give the question real consideration.
+
+"Because then it's spent," she said. "You can count it as lost today, and it won't
+bother you later. And there's nothing left between us that either of us has to
+manage." She paused. "It's cheaper than it sounds. Ask the schools what their
+blades cost when they don't come back."
+
+He had, as it happened, asked. It was in folder one: the line about Big Dog, lost
+to terrain. The thing about the schools was that they always came back, if not
+their blades, then their invoices.
+
+"And in addition to the fee?" he said.
+
+"One thing." For the first time she seemed to want something, and to want it in a
+small, specific way, the way people want the window seat. "Anything written that I
+find out there is mine to keep. Not the fragment. You can have the fragment. Other
+paper."
+
+"Other paper," Grosvenor repeated.
+
+"Letters. Ledgers. Whatever people leave lying about."
+
+He looked at her and could not, for the life of him, see what it was for. Marches
+paper was worthless. It was smugglers' tallies, love letters and waybills for
+shipments of salvage that had been resold four times before they were dug up. A
+Factor's clerks burned crates of the stuff every season. Either it meant nothing,
+and she was a woman with an odd hobby, or it meant something and she was not going
+to tell him what. He found, a little to his own surprise, that he could not tell
+which, and that she gave him nothing to tell it by.
+
+"Done," he said, because it cost nothing, and things that cost nothing were exactly
+the things one gave away.
 
 Grosvenor sat back. He let the silence go on long enough that most people would
 have filled it, and she didn't fill it. She sat with her hands on her knees and her
@@ -421,7 +461,7 @@ fires, with their drinks. I believe in this." He gestured at the tally-glass
 behind him, and its murmur seemed to rise a little, as though it knew. "I believe
 in things that can be counted. Do you know what I see when I look at your file? I
 see a woman who has failed at seven jobs out of eleven, and walked out of all of
-them, and charges nothing. I see an unusual risk profile. That's all it is."
+them, and wants paying before she starts. I see an unusual risk profile. That's all it is."
 
 "That's fair," she said.
 
@@ -450,7 +490,7 @@ afterward that he could not have told Halloran how long it had been.
 
 And that, for no reason he could identify, was the moment Orrin Grosvenor decided
 to hire her. He did not decide it because he trusted her, and he did not. He did
-not decide it because the price was good, though it was absurdly good. He decided
+not decide it because of the terms, which he'd have walked out on from anyone else. He decided
 it because she had said *it's all right* to him, in his own office, in the voice
 you use to a man who has dropped a glass at a party. Somewhere under the polish,
 in a place he did not go often, he wanted very much to see her fail.
@@ -463,6 +503,17 @@ professionals. You'll lead in the field. I'll want reports."
 "I'll be watching."
 
 "I know," she said. She sounded as if she meant it kindly.
+
+At the door she stopped and looked back past him, out of the window.
+
+"Someone's repainted the third bridge," she said. "The rail. It used to be green."
+
+He turned to look before he could stop himself. The rail of the third Aumerathi
+bridge from the left was red. He had looked at that bridge every working day for
+six years. He had no idea what colour it had been.
+
+When he turned back she was gone, and Halloran was holding the door with the
+expression of a man who had been about to say goodbye.
 
 ---
 
@@ -486,10 +537,44 @@ foot, at nine minutes past ten.
 It still showed no record of her arriving.
 
 He made a mental note to have the Idrissene technicians look at it. Then he made a
-second note to stop making notes about her, and went to lunch, and had a very good
-lunch, and did not think about her at all until three in the afternoon. Then he
-found himself standing in his own reception room, at the window, with the watering
-can from the clerks' office in his hand, and no memory of having decided to pick it
-up.
+second note to stop making notes about her, and went to lunch.
+
+Lunch was Dov Ashery, Saltern's man in Assay. That was good, because Ashery was
+easy. He was loud and generous and new to his money, and he ordered the second
+bottle before the first was finished. Grosvenor had been handling him for three
+years, the way you handle a large friendly dog: warmly, and with one hand always on
+the collar. They had a dull little matter to settle about Combine shipping credit,
+and Grosvenor had intended to let Ashery win it, because Ashery winning small
+things was cheaper than Ashery losing them.
+
+He did not let Ashery win it.
+
+He could not afterwards have said why. Somewhere between the soup and the fish he
+found he wanted, quite badly, to put his hand on something and feel it give. So he
+leaned, gently, on the shipping credit. Then he leaned a little less gently on the
+outstanding Combine paper Merevant held. Then, because Ashery was laughing and
+not folding, he mentioned that Merevant had reviewed certain Combine claims against
+its underwriters, and was not minded to honour a write-off for a hunting construct
+"lost to terrain" on an operation Saltern had no business running in the first place.
+
+Ashery stopped laughing. He put down his fork.
+
+"Glasswater," he said. "Now why would Merevant be reading the Glasswater report,
+Orrin?"
+
+Grosvenor had a smooth answer. He gave it. It was a good answer. Ashery nodded at it
+pleasantly, the way you nod at a dog that has done its trick, and changed the
+subject to horses, and paid for lunch, which he had never once done in three years.
+
+Walking back to the spire, Grosvenor went over the conversation twice, found the
+place where he had pulled the collar instead of holding it, and named it, with some
+precision, as the fish. The fish had been overdone. A man's judgement suffered on an
+overdone fish. He resolved to speak to the kitchen.
+
+He did not think about her at all until three in the afternoon. Then he found
+himself standing in his own reception room, at the window, with the watering can
+from the clerks' office in his hand, and no memory of having decided to pick it up.
 
 The fig, he was annoyed to see, did look thirsty.
+
+The third bridge was still red.

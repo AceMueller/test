@@ -80,3 +80,23 @@ Decisions from the editor, newest first. Canon unless later overturned.
 - `chapters/01-the-reputation-scene.md` (first draft, for review) and
   `bible/style.md` (working rules).
 - New names introduced: Merevant's seat is the city of **Assay**; Grosvenor's deputy is **Halloran**.
+
+## 2026-11-30: Asa is too much of a sphinx
+- **Editor's note:** mostly likes the protagonist, but she's a little too much of a
+  sphinx. The fee scene was the clearest case: she was negotiating against herself.
+- **Rule:** she isn't random. She seems to have an agenda, but it's so obscure and so
+  much in flux that it's inscrutable.
+- **Ch. 1 revision:** a modest (not absurd) fee, **paid upfront in coin** (no leash, no
+  trail), plus a specific want: **any paper she finds in the field is hers.** The
+  fig-water request during the negotiation was cut.
+
+## 2026-11-30: Ch. 1 ending; sphinx balance
+- **Some off-topic sphinxness is good.** The problem is only self-defeating or
+  silly behaviour, not strangeness. Added an off-topic beat as she leaves (the
+  repainted bridge rail).
+- **Keep what works:** Grosvenor is a man of levers, and she's disorienting and annoying
+  to him *because* none of them find purchase.
+- **Ending revised:** his plan not to think about her goes slightly wrong. His residual
+  irritation makes him squeeze Saltern's man Dov Ashery over Glasswater at lunch,
+  which tips Saltern off that Merevant is on the Ferrow account. (This is Merevant's
+  reflex, *retaliate*, and it seeds Saltern's chase in ch. 5.) He blames the fish.

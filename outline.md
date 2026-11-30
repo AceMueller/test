@@ -91,6 +91,7 @@ recommendation line whose source isn't recorded.
    meet the Saltern survivor, who is still chasing someone.
    **Document:** *Saltern after-action report, "Glasswater."*
 5. **First blood.** *(Dace)* A Saltern crew, chasing the same prize, hits them.
+   (They're there because Grosvenor tipped off Saltern's Dov Ashery at lunch in ch. 1.)
    This is a kung fu set piece: Dace's academy forms are beautiful and readable.
    Asa ends her part of the fight with a small, odd choice and walks away from it.
    **Grosvenor watches through the scrying pool and logs her as useless.**
