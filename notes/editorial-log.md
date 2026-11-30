@@ -29,3 +29,9 @@ Decisions from the editor, newest first. Canon unless later overturned.
 - **Atmosphere of living in the wreckage of something greater.** Source: Chinese
   history or the Netheril arc. Claude recommends Netheril-led with Chinese
   dynastic-cycle fatalism as texture (see memo). *Pending editor confirmation.*
+
+## 2026-11-30: How she wins; scope
+- **She wins not just by being unreadable** but by **stress tolerance** and the
+  ability to **function in a world where reality is under constant chaotic
+  negotiation.**
+- **One novel for now,** self-contained, and ideally a good trailer for a broader setting.

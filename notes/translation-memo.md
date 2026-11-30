@@ -104,6 +104,42 @@ they want, and the robust move ends the fight by making the prize worthless.
   it can't really hold. Both are about living after something greater. They
   combine without making the book read as Chinese-coded or wuxia.
 
+## Reality under negotiation
+
+*Decided:* the world, especially the Marches, is a place where reality itself is
+under constant, chaotic negotiation. Proposal:
+
+- **Augury doesn't only predict, it enforces.** Inside a House's territory, its
+  engines predict life so completely that the prediction holds reality in place.
+  Roads go where the ledgers say, and people act as their dossiers say. That's the
+  Zone's predictability made literal, and slightly uncanny.
+- **The Marches are where the engines overlap.** Rival Houses' augury, half-dead
+  relics from the last cycle and wards nobody controls all assert competing
+  versions of what's true. Distances, allegiances, the behaviour of magic and
+  sometimes the past are all contested. No model fully works, as in the source,
+  except here the failure is physical.
+- **Why this is her terrain.** Legible magic and drilled technique assume a stable
+  world, so they break or misfire when the ground renegotiates under them. Under
+  that stress people narrow to instinct, which is exactly what an ambush (or the
+  terrain) expects. Her stress tolerance and non-attachment ("nothing is real, and
+  she knows it") let her keep functioning when the rules change mid-fight.
+- **It stays vague.** It's never stated whether she *affects* the negotiation or
+  simply survives it. The discipline's status remains as decided above.
+- **Recursion in the terrain, again.** Failed operations leave behind not only
+  burned agents but contested patches of reality: a safehouse that is sometimes
+  there, a road that still obeys a dead House's ledger.
+
+## Built as a trailer
+
+*Decided:* one self-contained novel that works as a trailer for the larger setting.
+- The job resolves completely, and the robust move closes the plot.
+- The world opens outward through the in-world documents (after-action reports,
+  manual fragments, dossiers, smuggler's notes), which suggest more Houses, more
+  Marches, more fallen ages and more practitioners than the plot visits.
+- Hooks that are earned rather than dangled: the stack of failed operations
+  (Grossman's report becomes the next Johnson's reading), the initiated survivors,
+  who recommended her, and the empire cycle turning.
+
 ## Status of the discipline
 
 *Decided by editor:* vague. Not easily legible as magic; not widely respected by
@@ -121,11 +157,10 @@ Proposal for how that shows up on the page:
 
 ## Tensions that need your call
 
-1. **How much on-page fighting?** Kung fu films revel in combat. The source says
-   "brute force is a cheap thrill." My proposal: plenty of kinetic fights, but each
-   one is won by being unreadable rather than by power, and her best fights are the
-   ones she ends or walks out of (*Sanjuro*: the best sword stays in its scabbard).
-   Other characters get the spectacular set pieces.
+1. **How fights are won.** *Decided:* not only by being unreadable. She wins by
+   **stress tolerance** and by being able to **function while reality itself is
+   under chaotic negotiation**, where opponents' skills depend on the world
+   holding still. (See "Reality under negotiation" below.)
 2. **Is the discipline magic?** *Decided:* deliberately vague. It isn't easily
    legible as magic, and practitioners of legible magic don't widely respect it.
    (See "Status of the discipline" below.)
@@ -133,8 +168,8 @@ Proposal for how that shows up on the page:
    deliberately generic high fantasy with a kung fu edge: a stolen manual, a
    ranked reputation, the expected climactic duel. The duel never happens the way the
    reader is set up to expect.
-4. **Scope.** Keep the single job as the whole novel, with the empire cycle as
-   backdrop? I recommend yes.
+4. **Scope.** *Decided:* one novel for now, self-contained, and built to be a
+   good trailer for a broader setting.
 5. **Names and texture.** Decided: high fantasy, *not* explicitly wuxia. Kung fu
    films are a vibe source (manuals, schools, lineages, duels), alongside the
    source's samurai and Melville films. Open: what the invented world's naming
