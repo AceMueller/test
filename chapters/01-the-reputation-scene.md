@@ -504,6 +504,17 @@ professionals. You'll lead in the field. I'll want reports."
 
 "I know," she said. She sounded as if she meant it kindly.
 
+At the door she stopped and looked back past him, out of the window.
+
+"Someone's repainted the third bridge," she said. "The rail. It used to be green."
+
+He turned to look before he could stop himself. The rail of the third Aumerathi
+bridge from the left was red. He had looked at that bridge every working day for
+six years. He had no idea what colour it had been.
+
+When he turned back she was gone, and Halloran was holding the door with the
+expression of a man who had been about to say goodbye.
+
 ---
 
 After she had gone (by the lift this time, Halloran said, though he said it
@@ -526,10 +537,44 @@ foot, at nine minutes past ten.
 It still showed no record of her arriving.
 
 He made a mental note to have the Idrissene technicians look at it. Then he made a
-second note to stop making notes about her, and went to lunch, and had a very good
-lunch, and did not think about her at all until three in the afternoon. Then he
-found himself standing in his own reception room, at the window, with the watering
-can from the clerks' office in his hand, and no memory of having decided to pick it
-up.
+second note to stop making notes about her, and went to lunch.
+
+Lunch was Dov Ashery, Saltern's man in Assay. That was good, because Ashery was
+easy. He was loud and generous and new to his money, and he ordered the second
+bottle before the first was finished. Grosvenor had been handling him for three
+years, the way you handle a large friendly dog: warmly, and with one hand always on
+the collar. They had a dull little matter to settle about Combine shipping credit,
+and Grosvenor had intended to let Ashery win it, because Ashery winning small
+things was cheaper than Ashery losing them.
+
+He did not let Ashery win it.
+
+He could not afterwards have said why. Somewhere between the soup and the fish he
+found he wanted, quite badly, to put his hand on something and feel it give. So he
+leaned, gently, on the shipping credit. Then he leaned a little less gently on the
+outstanding Combine paper Merevant held. Then, because Ashery was laughing and
+not folding, he mentioned that Merevant had reviewed certain Combine claims against
+its underwriters, and was not minded to honour a write-off for a hunting construct
+"lost to terrain" on an operation Saltern had no business running in the first place.
+
+Ashery stopped laughing. He put down his fork.
+
+"Glasswater," he said. "Now why would Merevant be reading the Glasswater report,
+Orrin?"
+
+Grosvenor had a smooth answer. He gave it. It was a good answer. Ashery nodded at it
+pleasantly, the way you nod at a dog that has done its trick, and changed the
+subject to horses, and paid for lunch, which he had never once done in three years.
+
+Walking back to the spire, Grosvenor went over the conversation twice, found the
+place where he had pulled the collar instead of holding it, and named it, with some
+precision, as the fish. The fish had been overdone. A man's judgement suffered on an
+overdone fish. He resolved to speak to the kitchen.
+
+He did not think about her at all until three in the afternoon. Then he found
+himself standing in his own reception room, at the window, with the watering can
+from the clerks' office in his hand, and no memory of having decided to pick it up.
 
 The fig, he was annoyed to see, did look thirsty.
+
+The third bridge was still red.

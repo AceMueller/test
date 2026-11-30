@@ -89,3 +89,14 @@ Decisions from the editor, newest first. Canon unless later overturned.
 - **Ch. 1 revision:** a modest (not absurd) fee, **paid upfront in coin** (no leash, no
   trail), plus a specific want: **any paper she finds in the field is hers.** The
   fig-water request during the negotiation was cut.
+
+## 2026-11-30: Ch. 1 ending; sphinx balance
+- **Some off-topic sphinxness is good.** The problem is only self-defeating or
+  silly behaviour, not strangeness. Added an off-topic beat as she leaves (the
+  repainted bridge rail).
+- **Keep what works:** Grosvenor is a man of levers, and she's disorienting and annoying
+  to him *because* none of them find purchase.
+- **Ending revised:** his plan not to think about her goes slightly wrong. His residual
+  irritation makes him squeeze Saltern's man Dov Ashery over Glasswater at lunch,
+  which tips Saltern off that Merevant is on the Ferrow account. (This is Merevant's
+  reflex, *retaliate*, and it seeds Saltern's chase in ch. 5.) He blames the fish.
