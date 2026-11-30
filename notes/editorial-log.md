@@ -35,3 +35,10 @@ Decisions from the editor, newest first. Canon unless later overturned.
   ability to **function in a world where reality is under constant chaotic
   negotiation.**
 - **One novel for now,** self-contained, and ideally a good trailer for a broader setting.
+
+## 2026-11-30: Atmosphere and names
+- **Confirmed:** Netheril-led atmosphere (living in the wreckage of a greater
+  magical age), with Chinese dynastic-cycle fatalism as texture.
+- **Confirmed:** names salvaged from a dead language nobody fully speaks
+  (Ledger-tongue).
+- First drafts: `bible/world.md`, `bible/history.md`.
