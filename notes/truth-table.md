@@ -34,3 +34,28 @@ author fiat. Candidate means (to be developed during drafting):
 - **The wreckage as infrastructure.** Each failed op left people and places he
   still has hooks into: the double, the handler, the Caul remnant.
 - **The feed sabotage inside Merevant** (ch. 9) may be partly his.
+
+## Drafting decisions (made while writing draft 1; editor may overturn)
+
+- **The leak mechanics.** Halloran recruited Pell to report privately to Merevant.
+  From ch. 6 on, Ferrow charms Pell into a second channel. Asa knows about both and
+  uses them (ch. 7, ch. 24).
+- **Ch. 2 instruction.** She tells Dace to leave his Hask blade and carry a staff. He
+  disobeys and hides the blade in the carriage. Pell reports the instruction, so the
+  ch. 7 ambush is built around Dace with a staff, and Dace's disobedience breaks it.
+- **The fragment** is in a hand Asa recognizes: possibly the mentor's. It's never
+  confirmed. The chapter epigraphs "from the manual" are from this fragment.
+- **The robust move** uses every channel at once: Pell's line to Merevant, Moll to
+  Hask, Reader Tamsine to Idrisse, Brannock/Ashery to Saltern, plus Caul's ledger.
+  The fragment goes out with the record, so everyone has it and nobody can use it.
+- **Recommendation sources in the text** (three, incompatible): Grosvenor's own seal
+  (ch. 1), Moll implying Hask put her up to watch her fail (ch. 22), and Ferrow
+  implying he asked for her, in the truth she declines (ch. 25).
+- **Pell's fate:** survives, isn't initiated, and goes back to Assay. His self-serving
+  account feeds Grosvenor's wrong report.
+- **New names:** Instructor **Aurek Moll** (Hask, the hollow counterpart);
+  **Iona Vasse** (the burned handler, Op C); **Brannock** (Saltern survivor, Op A);
+  **Reader Tamsine** (Idrissene seer, Op D); **Comptroller Weft** (Caul remnant);
+  free port **Lanthorn**; Aumerathi ruin **the Counting Stair**; Ivo's relic carriage
+  **the Countess**, with constructs **Patience** (hauler) and **Mutt** (scout); the
+  **Eye**, a scrying stone on the Countess that Grosvenor watches through.
